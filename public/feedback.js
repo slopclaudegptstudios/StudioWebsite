@@ -1,7 +1,7 @@
 if(location.protocol==='file:'){
   const link=document.createElement('a')
   link.className='cta'
-  link.href='https://studiowebsite-a70i.netlify.app/'+(document.currentScript.dataset.game==='ideas'?'suggestions.html':document.currentScript.dataset.game+'/')+'#submit'
+  link.href='https://devslopstudios.netlify.app/'+(document.currentScript.dataset.game==='ideas'?'suggestions.html':document.currentScript.dataset.game+'/')+'#submit'
   link.textContent='Open the live submission form ↗'
   document.querySelector('main').append(link)
 } else {
