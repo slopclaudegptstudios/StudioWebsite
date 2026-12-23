@@ -1,7 +1,7 @@
 import jpeg from "jpeg-js"
 import { getStore } from "@netlify/blobs"
 import { createHash, createHmac, randomUUID } from "node:crypto"
-const games = ["beyond","inside","raids","village","nebula-kush","ideas"]
+const games = ["beyond","inside","raids","village","nebula-kush","godotpoch","ideas"]
 const categories = ["Bug","Suggestion","Balance","Other"]
 const reply = (message,status=200) => Response.json({message},{status,headers:{"Cache-Control":"no-store"}})
 const hash = s => createHash("sha256").update(s).digest("hex")
